@@ -1,0 +1,3402 @@
+[
+  {
+    "category": "illustration_basics",
+    "word": "illustration",
+    "chinese": "插画",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "This illustration has a calm and dreamy mood.",
+    "example_cn": "这张插画有一种平静而梦幻的氛围。",
+    "synonyms": [
+      "artwork"
+    ],
+    "related_words": [
+      "visual",
+      "image",
+      "style"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "illustrator",
+    "chinese": "插画师",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "The illustrator specializes in children's books.",
+    "example_cn": "这位插画师专门做儿童绘本。",
+    "synonyms": [
+      "artist"
+    ],
+    "related_words": [
+      "illustration",
+      "artwork",
+      "style"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "artwork",
+    "chinese": "作品",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "She shared her latest artwork online.",
+    "example_cn": "她在网上分享了自己最新的作品。",
+    "synonyms": [
+      "piece"
+    ],
+    "related_words": [
+      "illustration",
+      "final piece",
+      "style"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "visual",
+    "chinese": "视觉的",
+    "part_of_speech": "adjective",
+    "difficulty": 1,
+    "example_en": "The poster needs stronger visual impact.",
+    "example_cn": "这张海报需要更强的视觉冲击力。",
+    "synonyms": [
+      "visible"
+    ],
+    "related_words": [
+      "image",
+      "visual language",
+      "contrast"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "image",
+    "chinese": "图像",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "The image should be simple and readable.",
+    "example_cn": "这张图像应该简洁且易读。",
+    "synonyms": [
+      "picture"
+    ],
+    "related_words": [
+      "visual",
+      "illustration",
+      "scene"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "drawing",
+    "chinese": "绘画；素描",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "This drawing focuses on hand anatomy.",
+    "example_cn": "这张绘画主要练习手部解剖。",
+    "synonyms": [
+      "sketch"
+    ],
+    "related_words": [
+      "sketch",
+      "line art",
+      "anatomy"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "sketch",
+    "chinese": "草图",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Start with a quick sketch before refining the pose.",
+    "example_cn": "在细化姿势前先画一个快速草图。",
+    "synonyms": [
+      "rough draft"
+    ],
+    "related_words": [
+      "drawing",
+      "draft",
+      "outline"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "draft",
+    "chinese": "草稿",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "This draft still needs a better background.",
+    "example_cn": "这份草稿的背景还需要加强。",
+    "synonyms": [
+      "rough"
+    ],
+    "related_words": [
+      "sketch",
+      "outline",
+      "final piece"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "outline",
+    "chinese": "轮廓",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Keep the outline clean and readable.",
+    "example_cn": "让轮廓保持干净清晰。",
+    "synonyms": [
+      "contour"
+    ],
+    "related_words": [
+      "line art",
+      "shape",
+      "silhouette"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "line art",
+    "chinese": "线稿",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The line art is ready for coloring.",
+    "example_cn": "线稿已经可以上色了。",
+    "synonyms": [
+      "inked lines"
+    ],
+    "related_words": [
+      "outline",
+      "stroke",
+      "rendering"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "rendering",
+    "chinese": "刻画；渲染表现",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Her rendering of fabric looks very realistic.",
+    "example_cn": "她对布料的刻画看起来很真实。",
+    "synonyms": [
+      "shading"
+    ],
+    "related_words": [
+      "detail",
+      "form",
+      "volume"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "detail",
+    "chinese": "细节",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Add more detail to the character's clothing.",
+    "example_cn": "给角色服装增加更多细节。",
+    "synonyms": [
+      "feature"
+    ],
+    "related_words": [
+      "rendering",
+      "texture",
+      "structure"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "subject",
+    "chinese": "主体",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "The subject should stand out from the background.",
+    "example_cn": "主体应该从背景中凸显出来。",
+    "synonyms": [
+      "main subject"
+    ],
+    "related_words": [
+      "focal point",
+      "background",
+      "contrast"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "object",
+    "chinese": "物体",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Use simple shapes to block in the object.",
+    "example_cn": "先用简单形状概括这个物体。",
+    "synonyms": [
+      "item"
+    ],
+    "related_words": [
+      "shape",
+      "form",
+      "structure"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "character",
+    "chinese": "角色",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "The character needs a clearer silhouette.",
+    "example_cn": "这个角色需要更清晰的剪影。",
+    "synonyms": [
+      "figure"
+    ],
+    "related_words": [
+      "pose",
+      "expression",
+      "character design"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "figure",
+    "chinese": "人物形象",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The figure is slightly off balance.",
+    "example_cn": "这个人物形象的平衡有点问题。",
+    "synonyms": [
+      "human form"
+    ],
+    "related_words": [
+      "character",
+      "anatomy",
+      "gesture"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "portrait",
+    "chinese": "肖像",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "This portrait captures her personality well.",
+    "example_cn": "这幅肖像很好地表现了她的个性。",
+    "synonyms": [
+      "likeness"
+    ],
+    "related_words": [
+      "expression",
+      "pose",
+      "subject"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "pose",
+    "chinese": "姿势",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Try a more dynamic pose for the hero.",
+    "example_cn": "给主角试一个更有动感的姿势。",
+    "synonyms": [
+      "posture"
+    ],
+    "related_words": [
+      "gesture",
+      "character",
+      "action"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "gesture",
+    "chinese": "动势",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The gesture drawing should feel loose and alive.",
+    "example_cn": "动态速写应该有松弛而鲜活的感觉。",
+    "synonyms": [
+      "movement"
+    ],
+    "related_words": [
+      "pose",
+      "figure",
+      "action"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "expression",
+    "chinese": "表情",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Her facial expression shows quiet sadness.",
+    "example_cn": "她的面部表情表现出安静的悲伤。",
+    "synonyms": [
+      "facial expression"
+    ],
+    "related_words": [
+      "emotion",
+      "portrait",
+      "character"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "background",
+    "chinese": "背景",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Blur the background to emphasize the character.",
+    "example_cn": "虚化背景来突出角色。",
+    "synonyms": [
+      "backdrop"
+    ],
+    "related_words": [
+      "foreground",
+      "scene",
+      "subject"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "foreground",
+    "chinese": "前景",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Add plants in the foreground for more depth.",
+    "example_cn": "在前景加入植物来增强空间深度。",
+    "synonyms": [
+      "front area"
+    ],
+    "related_words": [
+      "background",
+      "middle ground",
+      "depth"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "middle ground",
+    "chinese": "中景",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The middle ground helps connect the foreground and background.",
+    "example_cn": "中景有助于连接前景和背景。",
+    "synonyms": [
+      "midground"
+    ],
+    "related_words": [
+      "foreground",
+      "background",
+      "depth"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "scene",
+    "chinese": "场景",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "The whole scene feels warm and nostalgic.",
+    "example_cn": "整个场景给人一种温暖怀旧的感觉。",
+    "synonyms": [
+      "setting"
+    ],
+    "related_words": [
+      "background",
+      "mood",
+      "storytelling"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "setting",
+    "chinese": "环境设定",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The setting suggests a rainy evening in the city.",
+    "example_cn": "这个环境设定让人联想到城市里的雨夜。",
+    "synonyms": [
+      "environment"
+    ],
+    "related_words": [
+      "scene",
+      "theme",
+      "worldbuilding"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "style",
+    "chinese": "风格",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Her style mixes realism with decorative shapes.",
+    "example_cn": "她的风格融合了写实和装饰性形状。",
+    "synonyms": [
+      "look"
+    ],
+    "related_words": [
+      "aesthetic",
+      "visual language",
+      "illustration"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "concept",
+    "chinese": "概念",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The concept is strong, but the execution needs work.",
+    "example_cn": "概念很好，但执行还需要加强。",
+    "synonyms": [
+      "idea"
+    ],
+    "related_words": [
+      "theme",
+      "concept art",
+      "mood"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "idea",
+    "chinese": "想法",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Start by writing down your first idea.",
+    "example_cn": "先把你的第一个想法写下来。",
+    "synonyms": [
+      "concept"
+    ],
+    "related_words": [
+      "theme",
+      "draft",
+      "reference"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "theme",
+    "chinese": "主题",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "The theme of this piece is loneliness.",
+    "example_cn": "这幅作品的主题是孤独。",
+    "synonyms": [
+      "topic"
+    ],
+    "related_words": [
+      "mood",
+      "storytelling",
+      "concept"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "mood",
+    "chinese": "氛围",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Soft lighting creates a peaceful mood.",
+    "example_cn": "柔和的光线营造出宁静的氛围。",
+    "synonyms": [
+      "feeling"
+    ],
+    "related_words": [
+      "atmosphere",
+      "theme",
+      "color"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "atmosphere",
+    "chinese": "气氛",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Fog adds mystery to the atmosphere.",
+    "example_cn": "雾气给整体气氛增添了神秘感。",
+    "synonyms": [
+      "ambience"
+    ],
+    "related_words": [
+      "mood",
+      "scene",
+      "lighting"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "aesthetic",
+    "chinese": "审美；美学风格",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The overall aesthetic feels vintage and playful.",
+    "example_cn": "整体审美感觉复古又俏皮。",
+    "synonyms": [
+      "visual style"
+    ],
+    "related_words": [
+      "style",
+      "theme",
+      "palette"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "reference",
+    "chinese": "参考资料",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Use photo reference for the hands.",
+    "example_cn": "手部可以参考照片资料。",
+    "synonyms": [
+      "source"
+    ],
+    "related_words": [
+      "observation",
+      "anatomy",
+      "study"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "observation",
+    "chinese": "观察",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Good observation improves drawing accuracy.",
+    "example_cn": "良好的观察能提升绘画准确性。",
+    "synonyms": [
+      "study"
+    ],
+    "related_words": [
+      "reference",
+      "anatomy",
+      "proportion"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "imagination",
+    "chinese": "想象",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Imagination helps turn simple ideas into strong images.",
+    "example_cn": "想象力能把简单想法变成有力的画面。",
+    "synonyms": [
+      "creativity"
+    ],
+    "related_words": [
+      "concept",
+      "idea",
+      "storytelling"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "proportion",
+    "chinese": "比例",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The head-to-body proportion looks too small.",
+    "example_cn": "头身比例看起来太小了。",
+    "synonyms": [
+      "ratio"
+    ],
+    "related_words": [
+      "anatomy",
+      "structure",
+      "figure"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "anatomy",
+    "chinese": "解剖结构",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Studying anatomy makes poses more believable.",
+    "example_cn": "学习解剖会让姿势更可信。",
+    "synonyms": [
+      "body structure"
+    ],
+    "related_words": [
+      "proportion",
+      "figure",
+      "gesture"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "silhouette",
+    "chinese": "剪影轮廓",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "A clear silhouette makes the design easier to read.",
+    "example_cn": "清晰的剪影会让设计更容易识别。",
+    "synonyms": [
+      "outline shape"
+    ],
+    "related_words": [
+      "shape",
+      "character",
+      "contrast"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "shape",
+    "chinese": "形状",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Break the design into simple shapes first.",
+    "example_cn": "先把设计拆成简单形状。",
+    "synonyms": [
+      "form"
+    ],
+    "related_words": [
+      "silhouette",
+      "form",
+      "structure"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "form",
+    "chinese": "体积；形体",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Use light and shadow to describe the form.",
+    "example_cn": "用明暗来表现形体。",
+    "synonyms": [
+      "three-dimensional shape"
+    ],
+    "related_words": [
+      "volume",
+      "rendering",
+      "structure"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "volume",
+    "chinese": "体积感",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The shading gives the face more volume.",
+    "example_cn": "明暗让这张脸更有体积感。",
+    "synonyms": [
+      "mass"
+    ],
+    "related_words": [
+      "form",
+      "rendering",
+      "light"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "structure",
+    "chinese": "结构",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Check the structure before adding details.",
+    "example_cn": "加细节前先检查结构。",
+    "synonyms": [
+      "framework"
+    ],
+    "related_words": [
+      "anatomy",
+      "shape",
+      "form"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "balance",
+    "chinese": "平衡",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The composition needs better balance on the left side.",
+    "example_cn": "画面左侧需要更好的平衡。",
+    "synonyms": [
+      "stability"
+    ],
+    "related_words": [
+      "contrast",
+      "harmony",
+      "composition"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "contrast",
+    "chinese": "对比",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Use contrast to separate the subject from the background.",
+    "example_cn": "用对比把主体和背景区分开。",
+    "synonyms": [
+      "difference"
+    ],
+    "related_words": [
+      "balance",
+      "emphasis",
+      "value"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "rhythm",
+    "chinese": "节奏",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Repeating shapes can create visual rhythm.",
+    "example_cn": "重复的形状可以形成视觉节奏。",
+    "synonyms": [
+      "flow"
+    ],
+    "related_words": [
+      "harmony",
+      "composition",
+      "pattern"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "harmony",
+    "chinese": "和谐",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The colors work together in harmony.",
+    "example_cn": "这些颜色搭配得很和谐。",
+    "synonyms": [
+      "unity"
+    ],
+    "related_words": [
+      "balance",
+      "palette",
+      "rhythm"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "visual language",
+    "chinese": "视觉语言",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Her visual language is simple but expressive.",
+    "example_cn": "她的视觉语言简洁但很有表现力。",
+    "synonyms": [
+      "design language"
+    ],
+    "related_words": [
+      "style",
+      "storytelling",
+      "shape"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "storytelling",
+    "chinese": "叙事表达",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Strong storytelling makes the image memorable.",
+    "example_cn": "强的叙事表达会让画面更难忘。",
+    "synonyms": [
+      "narrative"
+    ],
+    "related_words": [
+      "theme",
+      "scene",
+      "emotion"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "composition study",
+    "chinese": "构图练习",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Do a quick composition study before painting.",
+    "example_cn": "正式上色前先做一个快速构图练习。",
+    "synonyms": [
+      "thumbnail study"
+    ],
+    "related_words": [
+      "composition",
+      "thumbnail sketch",
+      "layout"
+    ]
+  },
+  {
+    "category": "illustration_basics",
+    "word": "final piece",
+    "chinese": "成稿；最终作品",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "The final piece looks much stronger than the sketch.",
+    "example_cn": "最终成稿比草图强很多。",
+    "synonyms": [
+      "finished artwork"
+    ],
+    "related_words": [
+      "artwork",
+      "draft",
+      "rendering"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "composition",
+    "chinese": "构图",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "A strong composition guides the viewer's eye.",
+    "example_cn": "好的构图会引导观者视线。",
+    "synonyms": [
+      "layout"
+    ],
+    "related_words": [
+      "focal point",
+      "balance",
+      "flow"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "layout",
+    "chinese": "版面；布局",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Test the layout before adding color.",
+    "example_cn": "上色前先测试版面布局。",
+    "synonyms": [
+      "arrangement"
+    ],
+    "related_words": [
+      "composition",
+      "placement",
+      "grid"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "framing",
+    "chinese": "取景；框定画面",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The tree branches help with framing the subject.",
+    "example_cn": "树枝帮助框定了主体。",
+    "synonyms": [
+      "frame composition"
+    ],
+    "related_words": [
+      "cropping",
+      "focal point",
+      "scene"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "cropping",
+    "chinese": "裁切",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Tighter cropping makes the scene feel more intimate.",
+    "example_cn": "更紧的裁切让场景更有亲近感。",
+    "synonyms": [
+      "trim"
+    ],
+    "related_words": [
+      "framing",
+      "close-up",
+      "edge"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "focal point",
+    "chinese": "视觉焦点",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Use light to create a clear focal point.",
+    "example_cn": "用光线制造明确的视觉焦点。",
+    "synonyms": [
+      "center of interest"
+    ],
+    "related_words": [
+      "emphasis",
+      "contrast",
+      "subject"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "emphasis",
+    "chinese": "强调",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Too many details reduce emphasis.",
+    "example_cn": "过多细节会削弱强调效果。",
+    "synonyms": [
+      "stress"
+    ],
+    "related_words": [
+      "focal point",
+      "hierarchy",
+      "contrast"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "hierarchy",
+    "chinese": "视觉层级",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The text and image need a clearer hierarchy.",
+    "example_cn": "文字和图像之间需要更清晰的层级。",
+    "synonyms": [
+      "visual order"
+    ],
+    "related_words": [
+      "emphasis",
+      "composition",
+      "placement"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "placement",
+    "chinese": "位置安排",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The character's placement feels awkward.",
+    "example_cn": "角色的位置安排有些别扭。",
+    "synonyms": [
+      "positioning"
+    ],
+    "related_words": [
+      "alignment",
+      "spacing",
+      "layout"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "alignment",
+    "chinese": "对齐",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Better alignment makes the design cleaner.",
+    "example_cn": "更好的对齐会让设计更整洁。",
+    "synonyms": [
+      "line-up"
+    ],
+    "related_words": [
+      "placement",
+      "grid",
+      "margin"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "spacing",
+    "chinese": "间距",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The spacing between objects is too tight.",
+    "example_cn": "物体之间的间距太挤了。",
+    "synonyms": [
+      "distance"
+    ],
+    "related_words": [
+      "alignment",
+      "negative space",
+      "layout"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "negative space",
+    "chinese": "负空间",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Negative space helps the silhouette stand out.",
+    "example_cn": "负空间能让剪影更突出。",
+    "synonyms": [
+      "empty space"
+    ],
+    "related_words": [
+      "positive space",
+      "silhouette",
+      "balance"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "positive space",
+    "chinese": "正空间",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Balance the positive space with enough breathing room.",
+    "example_cn": "让正空间和适当留白保持平衡。",
+    "synonyms": [
+      "occupied space"
+    ],
+    "related_words": [
+      "negative space",
+      "shape",
+      "layout"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "symmetry",
+    "chinese": "对称",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Symmetry can make the design feel calm and formal.",
+    "example_cn": "对称会让设计显得平静而正式。",
+    "synonyms": [
+      "mirror balance"
+    ],
+    "related_words": [
+      "asymmetry",
+      "balance",
+      "center"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "asymmetry",
+    "chinese": "不对称",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Asymmetry often creates more energy in a composition.",
+    "example_cn": "不对称通常会让构图更有活力。",
+    "synonyms": [
+      "uneven balance"
+    ],
+    "related_words": [
+      "symmetry",
+      "balance",
+      "flow"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "center",
+    "chinese": "中心",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Placing everything in the center can feel static.",
+    "example_cn": "把所有东西都放在中心会显得呆板。",
+    "synonyms": [
+      "middle"
+    ],
+    "related_words": [
+      "edge",
+      "rule of thirds",
+      "focal point"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "edge",
+    "chinese": "边缘",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Watch the edge of the canvas when cropping.",
+    "example_cn": "裁切时注意画布边缘。",
+    "synonyms": [
+      "border"
+    ],
+    "related_words": [
+      "margin",
+      "cropping",
+      "canvas"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "margin",
+    "chinese": "留白边距",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Leave more margin around the figure.",
+    "example_cn": "人物周围留更多边距。",
+    "synonyms": [
+      "border space"
+    ],
+    "related_words": [
+      "edge",
+      "spacing",
+      "negative space"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "depth",
+    "chinese": "深度",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Overlap and scale help create depth.",
+    "example_cn": "重叠和尺度变化有助于制造深度。",
+    "synonyms": [
+      "spatial depth"
+    ],
+    "related_words": [
+      "perspective",
+      "foreground",
+      "background"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "perspective",
+    "chinese": "透视",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The room feels off because the perspective is inconsistent.",
+    "example_cn": "这个房间看起来不对，是因为透视不一致。",
+    "synonyms": [
+      "spatial perspective"
+    ],
+    "related_words": [
+      "vanishing point",
+      "horizon line",
+      "depth"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "vanishing point",
+    "chinese": "灭点",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "All the receding lines lead to one vanishing point.",
+    "example_cn": "所有后退的线都通向同一个灭点。",
+    "synonyms": [
+      "VP"
+    ],
+    "related_words": [
+      "perspective",
+      "horizon line",
+      "leading line"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "horizon line",
+    "chinese": "地平线",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Raise the horizon line for a higher viewpoint.",
+    "example_cn": "抬高地平线来获得更高的视角。",
+    "synonyms": [
+      "eye level"
+    ],
+    "related_words": [
+      "perspective",
+      "viewpoint",
+      "vanishing point"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "viewpoint",
+    "chinese": "视角",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "A lower viewpoint makes the character look powerful.",
+    "example_cn": "更低的视角会让角色看起来更强势。",
+    "synonyms": [
+      "point of view"
+    ],
+    "related_words": [
+      "angle",
+      "bird’s-eye view",
+      "worm’s-eye view"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "angle",
+    "chinese": "角度",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Change the camera angle to make the shot more dramatic.",
+    "example_cn": "改变镜头角度让画面更有戏剧性。",
+    "synonyms": [
+      "view angle"
+    ],
+    "related_words": [
+      "viewpoint",
+      "close-up",
+      "wide shot"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "bird’s-eye view",
+    "chinese": "鸟瞰视角",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "A bird’s-eye view makes the city feel vast.",
+    "example_cn": "鸟瞰视角会让城市显得非常辽阔。",
+    "synonyms": [
+      "top view"
+    ],
+    "related_words": [
+      "viewpoint",
+      "angle",
+      "wide shot"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "worm’s-eye view",
+    "chinese": "仰视视角",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Use a worm’s-eye view to exaggerate height.",
+    "example_cn": "用仰视视角来夸张高度。",
+    "synonyms": [
+      "low-angle view"
+    ],
+    "related_words": [
+      "viewpoint",
+      "angle",
+      "scale"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "close-up",
+    "chinese": "特写",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "A close-up helps show the character's emotion.",
+    "example_cn": "特写有助于表现角色情绪。",
+    "synonyms": [
+      "tight shot"
+    ],
+    "related_words": [
+      "wide shot",
+      "cropping",
+      "expression"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "wide shot",
+    "chinese": "全景",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Start with a wide shot to establish the environment.",
+    "example_cn": "先用全景建立环境信息。",
+    "synonyms": [
+      "long shot"
+    ],
+    "related_words": [
+      "close-up",
+      "scene",
+      "setting"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "overlap",
+    "chinese": "重叠",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Overlap makes the objects feel closer in space.",
+    "example_cn": "重叠会让物体更有空间前后关系。",
+    "synonyms": [
+      "layering"
+    ],
+    "related_words": [
+      "depth",
+      "scale",
+      "foreground"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "scale",
+    "chinese": "尺度；大小关系",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The giant moon changes the scale of the scene.",
+    "example_cn": "巨大的月亮改变了整个场景的尺度感。",
+    "synonyms": [
+      "size relationship"
+    ],
+    "related_words": [
+      "proportion",
+      "depth",
+      "emphasis"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "proportion in composition",
+    "chinese": "构图比例关系",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The proportion in composition feels more balanced now.",
+    "example_cn": "现在画面的比例关系更平衡了。",
+    "synonyms": [
+      "compositional ratio"
+    ],
+    "related_words": [
+      "scale",
+      "balance",
+      "layout"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "rule of thirds",
+    "chinese": "三分法",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Place the face near the intersection of the rule of thirds.",
+    "example_cn": "把脸放在三分法交点附近。",
+    "synonyms": [
+      "thirds grid"
+    ],
+    "related_words": [
+      "grid",
+      "focal point",
+      "placement"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "golden ratio",
+    "chinese": "黄金比例",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The spiral suggests a golden ratio arrangement.",
+    "example_cn": "这个螺旋暗示了黄金比例的安排。",
+    "synonyms": [
+      "golden section"
+    ],
+    "related_words": [
+      "composition",
+      "flow",
+      "balance"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "leading line",
+    "chinese": "引导线",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The road acts as a leading line toward the house.",
+    "example_cn": "道路像引导线一样把视线带向房子。",
+    "synonyms": [
+      "guide line"
+    ],
+    "related_words": [
+      "visual path",
+      "perspective",
+      "focal point"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "diagonal composition",
+    "chinese": "对角线构图",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "A diagonal composition adds movement and tension.",
+    "example_cn": "对角线构图会增加运动感和张力。",
+    "synonyms": [
+      "diagonal layout"
+    ],
+    "related_words": [
+      "triangular composition",
+      "flow",
+      "angle"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "triangular composition",
+    "chinese": "三角形构图",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Triangular composition makes the group feel stable.",
+    "example_cn": "三角形构图会让群像更稳定。",
+    "synonyms": [
+      "triangle layout"
+    ],
+    "related_words": [
+      "balance",
+      "composition",
+      "placement"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "grid",
+    "chinese": "网格",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Use a grid to align the main elements.",
+    "example_cn": "用网格来对齐主要元素。",
+    "synonyms": [
+      "guide grid"
+    ],
+    "related_words": [
+      "layout",
+      "alignment",
+      "rule of thirds"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "flow",
+    "chinese": "视觉流动",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The viewer's flow stops at the bright corner.",
+    "example_cn": "观者的视线流动会在那个亮角落停住。",
+    "synonyms": [
+      "movement"
+    ],
+    "related_words": [
+      "visual path",
+      "rhythm",
+      "leading line"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "visual path",
+    "chinese": "视线路径",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Create a visual path from the foreground to the focal point.",
+    "example_cn": "从前景到焦点建立一条视线路径。",
+    "synonyms": [
+      "eye path"
+    ],
+    "related_words": [
+      "flow",
+      "leading line",
+      "focal point"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "framing device",
+    "chinese": "框景元素",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The doorway works as a framing device.",
+    "example_cn": "门框起到了框景元素的作用。",
+    "synonyms": [
+      "natural frame"
+    ],
+    "related_words": [
+      "framing",
+      "scene",
+      "focal point"
+    ]
+  },
+  {
+    "category": "composition",
+    "word": "thumbnail sketch",
+    "chinese": "构图小稿",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Make three thumbnail sketches before choosing one.",
+    "example_cn": "定稿前先画三个构图小稿。",
+    "synonyms": [
+      "thumbnail"
+    ],
+    "related_words": [
+      "composition study",
+      "layout",
+      "draft"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "color",
+    "chinese": "颜色",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Color can completely change the mood of an image.",
+    "example_cn": "颜色能彻底改变一张图的氛围。",
+    "synonyms": [
+      "colour"
+    ],
+    "related_words": [
+      "palette",
+      "hue",
+      "tone"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "hue",
+    "chinese": "色相",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Shift the hue slightly toward orange.",
+    "example_cn": "把色相稍微往橙色方向偏一点。",
+    "synonyms": [
+      "color family"
+    ],
+    "related_words": [
+      "saturation",
+      "value",
+      "tone"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "saturation",
+    "chinese": "饱和度",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Lower the saturation in the background.",
+    "example_cn": "把背景的饱和度降低一些。",
+    "synonyms": [
+      "intensity"
+    ],
+    "related_words": [
+      "hue",
+      "value",
+      "muted"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "value",
+    "chinese": "明度",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Check the value pattern in grayscale.",
+    "example_cn": "先用灰度检查明度关系。",
+    "synonyms": [
+      "lightness"
+    ],
+    "related_words": [
+      "contrast in color",
+      "highlight color",
+      "shadow color"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "tone",
+    "chinese": "色调",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The overall tone is soft and muted.",
+    "example_cn": "整体色调柔和而低饱和。",
+    "synonyms": [
+      "color tone"
+    ],
+    "related_words": [
+      "hue",
+      "value",
+      "mood"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "tint",
+    "chinese": "综合色；加白后的颜色",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Add a blue tint to cool the light.",
+    "example_cn": "加一点蓝色的综合色让光更冷。",
+    "synonyms": [
+      "light tint"
+    ],
+    "related_words": [
+      "shade",
+      "hue",
+      "gradient"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "shade",
+    "chinese": "暗色；加黑后的颜色",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The leaves need a darker green shade.",
+    "example_cn": "这些叶子需要更深的绿色暗调。",
+    "synonyms": [
+      "dark tone"
+    ],
+    "related_words": [
+      "tint",
+      "shadow color",
+      "value"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "gradient",
+    "chinese": "渐变",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "A smooth gradient makes the sky feel softer.",
+    "example_cn": "平滑的渐变会让天空更柔和。",
+    "synonyms": [
+      "gradation"
+    ],
+    "related_words": [
+      "tone",
+      "palette",
+      "blend"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "palette",
+    "chinese": "色板；配色方案",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "This limited palette feels elegant and controlled.",
+    "example_cn": "这个限制色盘显得优雅而克制。",
+    "synonyms": [
+      "color palette"
+    ],
+    "related_words": [
+      "color scheme",
+      "limited palette",
+      "harmony in color"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "color scheme",
+    "chinese": "配色方案",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Try a warmer color scheme for this scene.",
+    "example_cn": "这个场景试试更暖一点的配色方案。",
+    "synonyms": [
+      "palette"
+    ],
+    "related_words": [
+      "complementary color",
+      "analogous color",
+      "monochrome"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "warm color",
+    "chinese": "暖色",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Warm colors make the room feel inviting.",
+    "example_cn": "暖色会让房间显得更有亲和力。",
+    "synonyms": [
+      "warm tone"
+    ],
+    "related_words": [
+      "cool color",
+      "color temperature",
+      "mood"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "cool color",
+    "chinese": "冷色",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Cool colors give the image a quiet feeling.",
+    "example_cn": "冷色会给画面一种安静的感觉。",
+    "synonyms": [
+      "cool tone"
+    ],
+    "related_words": [
+      "warm color",
+      "color temperature",
+      "atmosphere"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "neutral color",
+    "chinese": "中性色",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Neutral colors help the accent color stand out.",
+    "example_cn": "中性色能让点缀色更突出。",
+    "synonyms": [
+      "neutral tone"
+    ],
+    "related_words": [
+      "accent color",
+      "palette",
+      "balance"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "primary color",
+    "chinese": "原色",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Red is a primary color in traditional color theory.",
+    "example_cn": "在传统色彩理论中，红色是原色。",
+    "synonyms": [
+      "base color"
+    ],
+    "related_words": [
+      "secondary color",
+      "palette",
+      "hue"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "secondary color",
+    "chinese": "间色",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Orange is a secondary color made from red and yellow.",
+    "example_cn": "橙色是由红色和黄色混合得到的间色。",
+    "synonyms": [
+      "mixed color"
+    ],
+    "related_words": [
+      "primary color",
+      "analogous color",
+      "hue"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "complementary color",
+    "chinese": "互补色",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Blue and orange are complementary colors.",
+    "example_cn": "蓝色和橙色是一组互补色。",
+    "synonyms": [
+      "opposite color"
+    ],
+    "related_words": [
+      "contrast in color",
+      "palette",
+      "accent color"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "analogous color",
+    "chinese": "邻近色",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Use analogous colors for a softer transition.",
+    "example_cn": "用邻近色会有更柔和的过渡。",
+    "synonyms": [
+      "neighboring color"
+    ],
+    "related_words": [
+      "color scheme",
+      "harmony in color",
+      "palette"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "monochrome",
+    "chinese": "单色",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "A monochrome study is useful for checking value.",
+    "example_cn": "单色练习很适合检查明度。",
+    "synonyms": [
+      "single-color scheme"
+    ],
+    "related_words": [
+      "value",
+      "palette",
+      "limited palette"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "contrast in color",
+    "chinese": "色彩对比",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Strong contrast in color draws attention to the face.",
+    "example_cn": "强烈的色彩对比会把注意力拉到脸上。",
+    "synonyms": [
+      "color contrast"
+    ],
+    "related_words": [
+      "focal point",
+      "value",
+      "complementary color"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "harmony in color",
+    "chinese": "色彩和谐",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The painting succeeds because of its harmony in color.",
+    "example_cn": "这幅画成功的关键在于它的色彩和谐。",
+    "synonyms": [
+      "color harmony"
+    ],
+    "related_words": [
+      "palette",
+      "analogous color",
+      "balance"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "brightness",
+    "chinese": "亮度",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Reduce the brightness of the highlights.",
+    "example_cn": "把高光的亮度降一点。",
+    "synonyms": [
+      "luminance"
+    ],
+    "related_words": [
+      "value",
+      "highlight color",
+      "contrast in color"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "vivid",
+    "chinese": "鲜艳的",
+    "part_of_speech": "adjective",
+    "difficulty": 1,
+    "example_en": "The flowers are painted in vivid pinks and reds.",
+    "example_cn": "这些花被画成鲜艳的粉色和红色。",
+    "synonyms": [
+      "bright"
+    ],
+    "related_words": [
+      "muted",
+      "saturation",
+      "palette"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "muted",
+    "chinese": "灰的；低饱和的",
+    "part_of_speech": "adjective",
+    "difficulty": 2,
+    "example_en": "A muted background helps the character pop.",
+    "example_cn": "低饱和背景能让角色更突出。",
+    "synonyms": [
+      "subdued"
+    ],
+    "related_words": [
+      "vivid",
+      "desaturated color",
+      "tone"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "pastel",
+    "chinese": "粉彩色；柔和浅色",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Pastel colors give the image a gentle mood.",
+    "example_cn": "粉彩色会让画面更温柔。",
+    "synonyms": [
+      "soft pastel"
+    ],
+    "related_words": [
+      "muted",
+      "tint",
+      "palette"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "earthy tone",
+    "chinese": "大地色",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Earthy tones make the scene feel natural.",
+    "example_cn": "大地色会让场景显得自然。",
+    "synonyms": [
+      "earth color"
+    ],
+    "related_words": [
+      "palette",
+      "warm color",
+      "neutral color"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "color temperature",
+    "chinese": "冷暖感",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Adjust the color temperature to separate light and shadow.",
+    "example_cn": "调整冷暖感来区分亮部和暗部。",
+    "synonyms": [
+      "temperature"
+    ],
+    "related_words": [
+      "warm color",
+      "cool color",
+      "ambient color"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "local color",
+    "chinese": "固有色",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The apple's local color is red, but the light changes it.",
+    "example_cn": "苹果的固有色是红色，但光线会改变它。",
+    "synonyms": [
+      "base color"
+    ],
+    "related_words": [
+      "ambient color",
+      "reflected light",
+      "shadow color"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "highlight color",
+    "chinese": "提亮色",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Use a warm highlight color on the skin.",
+    "example_cn": "在皮肤上用暖色提亮。",
+    "synonyms": [
+      "highlight tone"
+    ],
+    "related_words": [
+      "shadow color",
+      "brightness",
+      "value"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "shadow color",
+    "chinese": "阴影色",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The shadow color is too black and needs variation.",
+    "example_cn": "阴影色太黑了，需要更多变化。",
+    "synonyms": [
+      "shadow tone"
+    ],
+    "related_words": [
+      "highlight color",
+      "reflected light",
+      "ambient color"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "reflected light",
+    "chinese": "反光色",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "A little reflected light helps define the form.",
+    "example_cn": "一点反光色能帮助塑造形体。",
+    "synonyms": [
+      "bounce light"
+    ],
+    "related_words": [
+      "shadow color",
+      "form",
+      "ambient color"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "ambient color",
+    "chinese": "环境色",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The ambient color from the sky cools the whole scene.",
+    "example_cn": "天空带来的环境色让整个场景偏冷。",
+    "synonyms": [
+      "environment color"
+    ],
+    "related_words": [
+      "local color",
+      "reflected light",
+      "color temperature"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "accent color",
+    "chinese": "点缀色",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Use yellow as an accent color in the mostly blue scene.",
+    "example_cn": "在以蓝色为主的场景中用黄色做点缀色。",
+    "synonyms": [
+      "highlight color"
+    ],
+    "related_words": [
+      "neutral color",
+      "palette",
+      "contrast in color"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "color balance",
+    "chinese": "色彩平衡",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The image needs better color balance overall.",
+    "example_cn": "整张图整体还需要更好的色彩平衡。",
+    "synonyms": [
+      "balance"
+    ],
+    "related_words": [
+      "palette",
+      "harmony in color",
+      "accent color"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "color variation",
+    "chinese": "色彩变化",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Add subtle color variation to the skin.",
+    "example_cn": "给皮肤加入细微的色彩变化。",
+    "synonyms": [
+      "variation"
+    ],
+    "related_words": [
+      "local color",
+      "ambient color",
+      "reflected light"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "limited palette",
+    "chinese": "限制色盘",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "A limited palette makes the image feel unified.",
+    "example_cn": "限制色盘会让画面更统一。",
+    "synonyms": [
+      "restricted palette"
+    ],
+    "related_words": [
+      "palette",
+      "monochrome",
+      "color scheme"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "high contrast palette",
+    "chinese": "高对比配色",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "A high contrast palette creates a bold graphic look.",
+    "example_cn": "高对比配色会形成大胆的图形感。",
+    "synonyms": [
+      "strong contrast palette"
+    ],
+    "related_words": [
+      "low contrast palette",
+      "contrast in color",
+      "accent color"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "low contrast palette",
+    "chinese": "低对比配色",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "A low contrast palette creates a quiet, soft mood.",
+    "example_cn": "低对比配色会营造安静柔和的氛围。",
+    "synonyms": [
+      "soft contrast palette"
+    ],
+    "related_words": [
+      "high contrast palette",
+      "muted",
+      "harmony in color"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "desaturated color",
+    "chinese": "低饱和颜色",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Use desaturated colors in the distance.",
+    "example_cn": "远处用低饱和颜色。",
+    "synonyms": [
+      "muted color"
+    ],
+    "related_words": [
+      "muted",
+      "saturation",
+      "depth"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "over-saturated",
+    "chinese": "过饱和的",
+    "part_of_speech": "adjective",
+    "difficulty": 2,
+    "example_en": "The red looks over-saturated compared to the rest.",
+    "example_cn": "这个红色和其他部分比起来太过饱和了。",
+    "synonyms": [
+      "too intense"
+    ],
+    "related_words": [
+      "saturation",
+      "vivid",
+      "palette"
+    ]
+  },
+  {
+    "category": "color",
+    "word": "color script",
+    "chinese": "色彩脚本",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The color script maps the emotional flow of the story.",
+    "example_cn": "色彩脚本展示了故事情绪的流动变化。",
+    "synonyms": [
+      "color plan"
+    ],
+    "related_words": [
+      "storytelling",
+      "mood",
+      "palette"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "texture",
+    "chinese": "质感；纹理",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "The stone texture feels rough and heavy.",
+    "example_cn": "石头的质感显得粗糙而厚重。",
+    "synonyms": [
+      "surface detail"
+    ],
+    "related_words": [
+      "material",
+      "grain",
+      "pattern"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "surface",
+    "chinese": "表面",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Light hits the metal surface differently.",
+    "example_cn": "光线照在金属表面的方式不同。",
+    "synonyms": [
+      "outer layer"
+    ],
+    "related_words": [
+      "texture",
+      "material",
+      "highlight color"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "material",
+    "chinese": "材质",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Different materials reflect light in different ways.",
+    "example_cn": "不同材质反射光线的方式不同。",
+    "synonyms": [
+      "substance"
+    ],
+    "related_words": [
+      "texture",
+      "surface",
+      "rendering"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "pattern",
+    "chinese": "图案；规律纹样",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The dress pattern is too busy.",
+    "example_cn": "裙子的图案太花了。",
+    "synonyms": [
+      "motif"
+    ],
+    "related_words": [
+      "texture",
+      "rhythm",
+      "shape"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "grain",
+    "chinese": "颗粒感；纹路",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Paper grain adds a traditional feel.",
+    "example_cn": "纸张颗粒感会带来传统手绘感。",
+    "synonyms": [
+      "roughness"
+    ],
+    "related_words": [
+      "texture",
+      "surface",
+      "watercolor"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "stroke",
+    "chinese": "笔触",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Keep the stroke confident and simple.",
+    "example_cn": "笔触要自信而简洁。",
+    "synonyms": [
+      "mark"
+    ],
+    "related_words": [
+      "brushstroke",
+      "line art",
+      "rendering"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "brushstroke",
+    "chinese": "笔刷笔触",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Visible brushstrokes make the painting feel lively.",
+    "example_cn": "可见的笔触会让画面更有生命力。",
+    "synonyms": [
+      "paint stroke"
+    ],
+    "related_words": [
+      "stroke",
+      "texture",
+      "brush"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "brush",
+    "chinese": "笔刷",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Choose a soft brush for the clouds.",
+    "example_cn": "画云时选一个柔边笔刷。",
+    "synonyms": [
+      "tool"
+    ],
+    "related_words": [
+      "soft brush",
+      "hard brush",
+      "brush preset"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "pencil",
+    "chinese": "铅笔",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Start the study with a simple pencil sketch.",
+    "example_cn": "先用简单的铅笔草图开始练习。",
+    "synonyms": [
+      "graphite pencil"
+    ],
+    "related_words": [
+      "sketch",
+      "outline",
+      "charcoal"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "ink",
+    "chinese": "墨；墨水",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Ink lines usually look sharper than pencil lines.",
+    "example_cn": "墨线通常比铅笔线更利落。",
+    "synonyms": [
+      "ink wash"
+    ],
+    "related_words": [
+      "line art",
+      "outline",
+      "brush"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "watercolor",
+    "chinese": "水彩",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Watercolor creates soft and transparent layers.",
+    "example_cn": "水彩会形成柔和而透明的层次。",
+    "synonyms": [
+      "watercolour"
+    ],
+    "related_words": [
+      "gouache",
+      "gradient",
+      "texture"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "gouache",
+    "chinese": "水粉；不透明水彩",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Gouache is great for flat shapes and matte color.",
+    "example_cn": "水粉很适合画平面形状和哑光颜色。",
+    "synonyms": [
+      "opaque watercolor"
+    ],
+    "related_words": [
+      "watercolor",
+      "acrylic",
+      "matte"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "acrylic",
+    "chinese": "丙烯",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Acrylic dries faster than oil paint.",
+    "example_cn": "丙烯比油画颜料干得更快。",
+    "synonyms": [
+      "acrylic paint"
+    ],
+    "related_words": [
+      "oil paint",
+      "gouache",
+      "marker"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "oil paint",
+    "chinese": "油画颜料",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Oil paint blends smoothly on the canvas.",
+    "example_cn": "油画颜料在画布上能平滑过渡。",
+    "synonyms": [
+      "oil color"
+    ],
+    "related_words": [
+      "acrylic",
+      "blending",
+      "brushstroke"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "marker",
+    "chinese": "马克笔",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Use a marker for bold graphic shadows.",
+    "example_cn": "用马克笔画出大胆的图形化阴影。",
+    "synonyms": [
+      "felt-tip marker"
+    ],
+    "related_words": [
+      "ink",
+      "brush",
+      "contrast"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "charcoal",
+    "chinese": "炭笔",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Charcoal is useful for dramatic value studies.",
+    "example_cn": "炭笔很适合做强烈的明度练习。",
+    "synonyms": [
+      "charcoal stick"
+    ],
+    "related_words": [
+      "pencil",
+      "pastel",
+      "value"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "pastel",
+    "chinese": "粉彩",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Pastel creates a soft, dusty texture.",
+    "example_cn": "粉彩会形成柔和而粉感的质地。",
+    "synonyms": [
+      "pastel chalk"
+    ],
+    "related_words": [
+      "charcoal",
+      "texture",
+      "surface"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "dry brush",
+    "chinese": "干笔效果",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "A dry brush effect works well on old wood.",
+    "example_cn": "干笔效果很适合表现旧木头。",
+    "synonyms": [
+      "drybrush"
+    ],
+    "related_words": [
+      "rough texture",
+      "brushstroke",
+      "texture"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "soft brush",
+    "chinese": "柔边笔刷",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Use a soft brush for smooth skin shading.",
+    "example_cn": "皮肤平滑过渡时用柔边笔刷。",
+    "synonyms": [
+      "airbrush"
+    ],
+    "related_words": [
+      "hard brush",
+      "blending",
+      "opacity"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "hard brush",
+    "chinese": "硬边笔刷",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "A hard brush gives the shape a crisp edge.",
+    "example_cn": "硬边笔刷会让形状边缘更利落。",
+    "synonyms": [
+      "hard-edged brush"
+    ],
+    "related_words": [
+      "soft brush",
+      "shape",
+      "selection"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "textured brush",
+    "chinese": "纹理笔刷",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "A textured brush helps break up flat areas.",
+    "example_cn": "纹理笔刷能打破大面积平涂的单调感。",
+    "synonyms": [
+      "grain brush"
+    ],
+    "related_words": [
+      "brush preset",
+      "texture",
+      "grain"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "opacity",
+    "chinese": "不透明度",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Lower the opacity for softer edges.",
+    "example_cn": "降低不透明度来获得更柔和的边缘。",
+    "synonyms": [
+      "transparency level"
+    ],
+    "related_words": [
+      "flow setting",
+      "layer",
+      "blending"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "flow setting",
+    "chinese": "流量设置",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "A lower flow setting gives better control.",
+    "example_cn": "较低的流量设置会更容易控制。",
+    "synonyms": [
+      "flow"
+    ],
+    "related_words": [
+      "opacity",
+      "pressure sensitivity",
+      "brush"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "pressure sensitivity",
+    "chinese": "压感",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Pressure sensitivity makes lines feel natural.",
+    "example_cn": "压感会让线条更自然。",
+    "synonyms": [
+      "pen pressure"
+    ],
+    "related_words": [
+      "brush",
+      "stroke",
+      "tablet"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "blending",
+    "chinese": "混色；融合",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Too much blending can make the painting muddy.",
+    "example_cn": "过度混色会让画面发灰发脏。",
+    "synonyms": [
+      "mixing"
+    ],
+    "related_words": [
+      "smudge",
+      "soft brush",
+      "gradient"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "smudge",
+    "chinese": "涂抹",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Use smudge carefully on hair.",
+    "example_cn": "画头发时要谨慎使用涂抹。",
+    "synonyms": [
+      "smear"
+    ],
+    "related_words": [
+      "blending",
+      "brush",
+      "soft brush"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "layering",
+    "chinese": "叠加上色",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Layering helps build depth in the shadows.",
+    "example_cn": "叠加上色有助于建立阴影深度。",
+    "synonyms": [
+      "build-up"
+    ],
+    "related_words": [
+      "opacity",
+      "blending",
+      "rendering"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "rough texture",
+    "chinese": "粗糙质感",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The wall needs a rough texture.",
+    "example_cn": "这面墙需要更粗糙的质感。",
+    "synonyms": [
+      "coarse texture"
+    ],
+    "related_words": [
+      "smooth texture",
+      "texture",
+      "dry brush"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "smooth texture",
+    "chinese": "光滑质感",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Glass should have a cleaner, smooth texture.",
+    "example_cn": "玻璃应该有更干净、光滑的质感。",
+    "synonyms": [
+      "sleek texture"
+    ],
+    "related_words": [
+      "rough texture",
+      "surface",
+      "material"
+    ]
+  },
+  {
+    "category": "texture_brush",
+    "word": "brush preset",
+    "chinese": "笔刷预设",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Save this brush as a new preset.",
+    "example_cn": "把这个笔刷保存成一个新的预设。",
+    "synonyms": [
+      "preset"
+    ],
+    "related_words": [
+      "brush",
+      "textured brush",
+      "soft brush"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "narrative",
+    "chinese": "叙事",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The image has a clear narrative even without text.",
+    "example_cn": "这张图即使没有文字也有清晰的叙事。",
+    "synonyms": [
+      "storytelling"
+    ],
+    "related_words": [
+      "plot",
+      "scene transition",
+      "emotion"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "story beat",
+    "chinese": "情节节点",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "This illustration captures an important story beat.",
+    "example_cn": "这张插画抓住了一个重要的情节节点。",
+    "synonyms": [
+      "beat"
+    ],
+    "related_words": [
+      "plot",
+      "moment",
+      "sequence"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "plot",
+    "chinese": "情节",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The plot becomes clearer with each image.",
+    "example_cn": "随着每张图推进，情节变得更清晰。",
+    "synonyms": [
+      "storyline"
+    ],
+    "related_words": [
+      "narrative",
+      "sequence",
+      "scene transition"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "character design",
+    "chinese": "角色设计",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The character design should match the story world.",
+    "example_cn": "角色设计应该和故事世界观一致。",
+    "synonyms": [
+      "design"
+    ],
+    "related_words": [
+      "character",
+      "silhouette",
+      "worldbuilding"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "worldbuilding",
+    "chinese": "世界观构建",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Small props can strengthen the worldbuilding.",
+    "example_cn": "小道具可以强化世界观构建。",
+    "synonyms": [
+      "world design"
+    ],
+    "related_words": [
+      "setting",
+      "narrative",
+      "theme"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "emotion",
+    "chinese": "情绪",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Color and lighting both affect emotion.",
+    "example_cn": "颜色和光线都会影响情绪表达。",
+    "synonyms": [
+      "feeling"
+    ],
+    "related_words": [
+      "expression",
+      "mood",
+      "tension"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "tension",
+    "chinese": "张力",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The empty space creates quiet tension.",
+    "example_cn": "留白制造出一种安静的张力。",
+    "synonyms": [
+      "stress"
+    ],
+    "related_words": [
+      "conflict",
+      "mood shift",
+      "composition"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "conflict",
+    "chinese": "冲突",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "A strong conflict makes the story more engaging.",
+    "example_cn": "明显的冲突会让故事更吸引人。",
+    "synonyms": [
+      "clash"
+    ],
+    "related_words": [
+      "tension",
+      "plot",
+      "interaction"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "interaction",
+    "chinese": "互动",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The interaction between the two characters feels natural.",
+    "example_cn": "两个角色之间的互动很自然。",
+    "synonyms": [
+      "exchange"
+    ],
+    "related_words": [
+      "character",
+      "action",
+      "emotion"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "action",
+    "chinese": "动作",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Blurred lines can suggest fast action.",
+    "example_cn": "模糊的线条可以暗示快速动作。",
+    "synonyms": [
+      "movement"
+    ],
+    "related_words": [
+      "gesture",
+      "interaction",
+      "moment"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "moment",
+    "chinese": "瞬间；情节时刻",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Choose the moment with the strongest emotion.",
+    "example_cn": "选择情绪最强的那个瞬间。",
+    "synonyms": [
+      "instant"
+    ],
+    "related_words": [
+      "story beat",
+      "action",
+      "emotion"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "sequence",
+    "chinese": "连续画面；序列",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The sequence helps explain how the event unfolds.",
+    "example_cn": "连续画面有助于说明事件如何展开。",
+    "synonyms": [
+      "series"
+    ],
+    "related_words": [
+      "plot",
+      "pacing",
+      "scene transition"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "pacing",
+    "chinese": "节奏控制",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The pacing feels slow and reflective.",
+    "example_cn": "这个叙事节奏显得缓慢而沉思。",
+    "synonyms": [
+      "rhythm"
+    ],
+    "related_words": [
+      "sequence",
+      "plot",
+      "mood shift"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "symbolism",
+    "chinese": "象征",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The broken mirror adds symbolism to the scene.",
+    "example_cn": "破碎的镜子为场景增加了象征意味。",
+    "synonyms": [
+      "symbolic meaning"
+    ],
+    "related_words": [
+      "metaphor",
+      "theme",
+      "visual cue"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "metaphor",
+    "chinese": "隐喻",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The bird is used as a metaphor for freedom.",
+    "example_cn": "鸟被用作自由的隐喻。",
+    "synonyms": [
+      "figurative image"
+    ],
+    "related_words": [
+      "symbolism",
+      "theme",
+      "emotion"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "visual cue",
+    "chinese": "视觉提示",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "A red scarf acts as a visual cue for danger.",
+    "example_cn": "红围巾成了危险的视觉提示。",
+    "synonyms": [
+      "signal"
+    ],
+    "related_words": [
+      "symbolism",
+      "accent color",
+      "focal point"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "mood shift",
+    "chinese": "氛围转变",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The lighting marks a clear mood shift.",
+    "example_cn": "光线变化标志着明显的氛围转变。",
+    "synonyms": [
+      "change in mood"
+    ],
+    "related_words": [
+      "emotion",
+      "pacing",
+      "scene transition"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "storytelling image",
+    "chinese": "叙事性画面",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "A strong storytelling image suggests what happened before and after.",
+    "example_cn": "强的叙事性画面会暗示前后发生了什么。",
+    "synonyms": [
+      "narrative image"
+    ],
+    "related_words": [
+      "narrative",
+      "scene",
+      "moment"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "point of view",
+    "chinese": "叙事视角",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The point of view makes us feel close to the child.",
+    "example_cn": "这个叙事视角让我们更贴近孩子。",
+    "synonyms": [
+      "POV"
+    ],
+    "related_words": [
+      "viewpoint",
+      "emotion",
+      "narrative"
+    ]
+  },
+  {
+    "category": "visual_storytelling",
+    "word": "scene transition",
+    "chinese": "场景转换",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Use color to soften the scene transition.",
+    "example_cn": "用色彩来柔化场景转换。",
+    "synonyms": [
+      "transition"
+    ],
+    "related_words": [
+      "sequence",
+      "plot",
+      "mood shift"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "layer",
+    "chinese": "图层",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Put the sketch on a separate layer.",
+    "example_cn": "把草图放在单独的图层上。",
+    "synonyms": [
+      "layer"
+    ],
+    "related_words": [
+      "layer mask",
+      "opacity",
+      "merge"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "layer mask",
+    "chinese": "图层蒙版",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Use a layer mask instead of erasing directly.",
+    "example_cn": "用图层蒙版，不要直接擦掉。",
+    "synonyms": [
+      "mask"
+    ],
+    "related_words": [
+      "clipping mask",
+      "layer",
+      "selection"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "clipping mask",
+    "chinese": "剪贴蒙版",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "A clipping mask keeps the color inside the shape.",
+    "example_cn": "剪贴蒙版能让颜色只出现在形状内部。",
+    "synonyms": [
+      "clip mask"
+    ],
+    "related_words": [
+      "layer mask",
+      "layer",
+      "fill tool"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "selection",
+    "chinese": "选区",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Make a selection before adjusting the background.",
+    "example_cn": "调整背景前先建立选区。",
+    "synonyms": [
+      "selected area"
+    ],
+    "related_words": [
+      "transform",
+      "fill tool",
+      "eyedropper tool"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "transform",
+    "chinese": "变换",
+    "part_of_speech": "verb",
+    "difficulty": 1,
+    "example_en": "Transform the sketch to fix the perspective.",
+    "example_cn": "用变换工具调整草图透视。",
+    "synonyms": [
+      "adjust"
+    ],
+    "related_words": [
+      "resize",
+      "rotate",
+      "flip"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "resize",
+    "chinese": "调整大小",
+    "part_of_speech": "verb",
+    "difficulty": 1,
+    "example_en": "Resize the canvas before exporting.",
+    "example_cn": "导出前先调整画布大小。",
+    "synonyms": [
+      "scale"
+    ],
+    "related_words": [
+      "transform",
+      "canvas",
+      "export"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "rotate",
+    "chinese": "旋转",
+    "part_of_speech": "verb",
+    "difficulty": 1,
+    "example_en": "Rotate the canvas for a more comfortable drawing angle.",
+    "example_cn": "旋转画布来获得更舒服的绘画角度。",
+    "synonyms": [
+      "turn"
+    ],
+    "related_words": [
+      "transform",
+      "flip",
+      "canvas"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "flip",
+    "chinese": "翻转",
+    "part_of_speech": "verb",
+    "difficulty": 1,
+    "example_en": "Flip the image to check drawing mistakes.",
+    "example_cn": "把图像翻转一下检查绘画错误。",
+    "synonyms": [
+      "mirror"
+    ],
+    "related_words": [
+      "rotate",
+      "transform",
+      "canvas"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "duplicate",
+    "chinese": "复制",
+    "part_of_speech": "verb",
+    "difficulty": 1,
+    "example_en": "Duplicate the layer before editing.",
+    "example_cn": "编辑前先复制图层。",
+    "synonyms": [
+      "copy"
+    ],
+    "related_words": [
+      "layer",
+      "merge",
+      "undo"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "merge",
+    "chinese": "合并",
+    "part_of_speech": "verb",
+    "difficulty": 1,
+    "example_en": "Merge the texture layers when you're done.",
+    "example_cn": "完成后把纹理图层合并。",
+    "synonyms": [
+      "combine"
+    ],
+    "related_words": [
+      "layer",
+      "duplicate",
+      "export"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "opacity slider",
+    "chinese": "不透明度滑块",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Move the opacity slider to soften the brush effect.",
+    "example_cn": "调节不透明度滑块来柔化笔刷效果。",
+    "synonyms": [
+      "opacity control"
+    ],
+    "related_words": [
+      "opacity",
+      "brush tool",
+      "layer"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "brush tool",
+    "chinese": "笔刷工具",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Use the brush tool for most of the painting.",
+    "example_cn": "大部分绘制过程都要用到笔刷工具。",
+    "synonyms": [
+      "brush"
+    ],
+    "related_words": [
+      "eraser tool",
+      "eyedropper tool",
+      "fill tool"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "eraser tool",
+    "chinese": "橡皮工具",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "The eraser tool is too harsh here.",
+    "example_cn": "这里用橡皮工具会显得太生硬。",
+    "synonyms": [
+      "eraser"
+    ],
+    "related_words": [
+      "brush tool",
+      "layer mask",
+      "undo"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "eyedropper tool",
+    "chinese": "吸管工具",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Use the eyedropper tool to pick colors quickly.",
+    "example_cn": "用吸管工具快速取色。",
+    "synonyms": [
+      "color picker"
+    ],
+    "related_words": [
+      "brush tool",
+      "palette",
+      "selection"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "fill tool",
+    "chinese": "填充工具",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Use the fill tool for flat local color.",
+    "example_cn": "铺固有色时可以用填充工具。",
+    "synonyms": [
+      "bucket tool"
+    ],
+    "related_words": [
+      "selection",
+      "clipping mask",
+      "layer"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "undo",
+    "chinese": "撤销",
+    "part_of_speech": "verb",
+    "difficulty": 1,
+    "example_en": "Undo the last brushstroke if it feels wrong.",
+    "example_cn": "如果上一笔不对，就先撤销。",
+    "synonyms": [
+      "revert"
+    ],
+    "related_words": [
+      "redo",
+      "brush tool",
+      "duplicate"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "redo",
+    "chinese": "重做",
+    "part_of_speech": "verb",
+    "difficulty": 1,
+    "example_en": "Redo the step after checking the comparison.",
+    "example_cn": "对比后再重做这一步。",
+    "synonyms": [
+      "do again"
+    ],
+    "related_words": [
+      "undo",
+      "history",
+      "layer"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "canvas",
+    "chinese": "画布",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Zoom out to check the whole canvas.",
+    "example_cn": "缩小查看整个画布。",
+    "synonyms": [
+      "workspace"
+    ],
+    "related_words": [
+      "resize",
+      "rotate",
+      "file format"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "export",
+    "chinese": "导出",
+    "part_of_speech": "verb",
+    "difficulty": 1,
+    "example_en": "Export the final image as a PNG file.",
+    "example_cn": "把最终图片导出成 PNG 文件。",
+    "synonyms": [
+      "save out"
+    ],
+    "related_words": [
+      "file format",
+      "canvas",
+      "final piece"
+    ]
+  },
+  {
+    "category": "software",
+    "word": "file format",
+    "chinese": "文件格式",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Choose the right file format for printing.",
+    "example_cn": "为打印选择合适的文件格式。",
+    "synonyms": [
+      "format"
+    ],
+    "related_words": [
+      "export",
+      "PNG",
+      "PSD"
+    ]
+  }
+]

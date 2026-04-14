@@ -1,0 +1,1882 @@
+[
+  {
+    "category": "software_applications",
+    "word": "Adobe Photoshop",
+    "chinese": "Adobe Photoshop 图像编辑软件",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "I cleaned the scanned sketch in Adobe Photoshop.",
+    "example_cn": "我在 Adobe Photoshop 里清理了扫描草图。",
+    "synonyms": [
+      "Photoshop"
+    ],
+    "related_words": [
+      "digital painting",
+      "raster image",
+      "layer group"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Adobe Illustrator",
+    "chinese": "Adobe Illustrator 矢量绘图软件",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "I drew the logo mark in Adobe Illustrator so it stays sharp.",
+    "example_cn": "我在 Adobe Illustrator 里绘制标志图形，这样放大后仍然清晰。",
+    "synonyms": [
+      "Illustrator"
+    ],
+    "related_words": [
+      "vector path",
+      "anchor point",
+      "pen tool"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Adobe InDesign",
+    "chinese": "Adobe InDesign 排版软件",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "I placed the finished spreads into Adobe InDesign for the book dummy.",
+    "example_cn": "我把完成的跨页放进 Adobe InDesign 来制作书籍样稿。",
+    "synonyms": [
+      "InDesign"
+    ],
+    "related_words": [
+      "layout",
+      "spread",
+      "paragraph style"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Figma",
+    "chinese": "Figma 协作设计软件",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Our group used Figma to review the portfolio website layout.",
+    "example_cn": "我们小组用 Figma 检查作品集网站版面。",
+    "synonyms": [],
+    "related_words": [
+      "frame",
+      "component",
+      "prototype"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Procreate",
+    "chinese": "Procreate 数字绘画软件",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "She tested three color ideas in Procreate before painting the final.",
+    "example_cn": "她在 Procreate 里测试了三种配色，再开始画最终稿。",
+    "synonyms": [],
+    "related_words": [
+      "brush library",
+      "alpha lock",
+      "timelapse recording"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Clip Studio Paint",
+    "chinese": "Clip Studio Paint 漫画与插画软件",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Clip Studio Paint is useful when I need clean comic-style line work.",
+    "example_cn": "当我需要干净的漫画风格线稿时，Clip Studio Paint 很有用。",
+    "synonyms": [
+      "CSP"
+    ],
+    "related_words": [
+      "screentone",
+      "stabilizer",
+      "reference layer"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Adobe Fresco",
+    "chinese": "Adobe Fresco 数字绘画软件",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Adobe Fresco helped me imitate a loose watercolor wash.",
+    "example_cn": "Adobe Fresco 帮我模拟了松动的水彩铺色效果。",
+    "synonyms": [
+      "Fresco"
+    ],
+    "related_words": [
+      "watercolor brush",
+      "vector brush",
+      "live brush"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Blender",
+    "chinese": "Blender 三维制作软件",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "I built a simple room in Blender to check the perspective.",
+    "example_cn": "我在 Blender 里搭了一个简单房间来检查透视。",
+    "synonyms": [],
+    "related_words": [
+      "viewport",
+      "shader",
+      "render engine"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "After Effects",
+    "chinese": "After Effects 动效软件",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "After Effects helped me test a slow camera move for the title image.",
+    "example_cn": "After Effects 帮我测试了标题图的缓慢镜头运动。",
+    "synonyms": [
+      "AE"
+    ],
+    "related_words": [
+      "keyframe",
+      "timeline panel",
+      "motion test"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Premiere Pro",
+    "chinese": "Premiere Pro 视频剪辑软件",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "I cut the animatic in Premiere Pro before showing it in class.",
+    "example_cn": "我在 Premiere Pro 里剪了动态分镜，然后在课堂上展示。",
+    "synonyms": [
+      "Premiere"
+    ],
+    "related_words": [
+      "timeline panel",
+      "animatic",
+      "export preset"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Adobe Acrobat",
+    "chinese": "Adobe Acrobat PDF 检查软件",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Open the PDF in Adobe Acrobat to check the print comments.",
+    "example_cn": "用 Adobe Acrobat 打开 PDF 来检查印刷备注。",
+    "synonyms": [
+      "Acrobat"
+    ],
+    "related_words": [
+      "print proof",
+      "preflight panel",
+      "PDF export"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Adobe Bridge",
+    "chinese": "Adobe Bridge 素材管理软件",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Adobe Bridge keeps my reference photos organized by project.",
+    "example_cn": "Adobe Bridge 可以按项目整理我的参考照片。",
+    "synonyms": [
+      "Bridge"
+    ],
+    "related_words": [
+      "asset library",
+      "metadata",
+      "batch export"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Lightroom",
+    "chinese": "Lightroom 照片管理与调色软件",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "I adjusted the reference photo in Lightroom to study the lighting.",
+    "example_cn": "我在 Lightroom 里调整参考照片来研究光线。",
+    "synonyms": [],
+    "related_words": [
+      "reference photo",
+      "color grading",
+      "image research"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Affinity Designer",
+    "chinese": "Affinity Designer 矢量设计软件",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Affinity Designer works well for simple vector icons in my map illustration.",
+    "example_cn": "Affinity Designer 很适合制作地图插画里的简单矢量图标。",
+    "synonyms": [],
+    "related_words": [
+      "vector path",
+      "artboard",
+      "export persona"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Affinity Photo",
+    "chinese": "Affinity Photo 图像编辑软件",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "I used Affinity Photo to correct the color of a scanned gouache piece.",
+    "example_cn": "我用 Affinity Photo 校正了一张扫描水粉作品的颜色。",
+    "synonyms": [],
+    "related_words": [
+      "raster image",
+      "adjustment layer",
+      "blend mode"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Corel Painter",
+    "chinese": "Corel Painter 数字绘画软件",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Corel Painter gave the background a more natural brush texture.",
+    "example_cn": "Corel Painter 让背景有了更自然的笔触质感。",
+    "synonyms": [
+      "Painter"
+    ],
+    "related_words": [
+      "brush engine",
+      "paper texture",
+      "digital painting"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Rebelle",
+    "chinese": "Rebelle 自然媒介绘画软件",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Rebelle helped me study how wet paint spreads on paper.",
+    "example_cn": "Rebelle 帮我研究湿颜料在纸上扩散的效果。",
+    "synonyms": [],
+    "related_words": [
+      "watercolor simulation",
+      "paper grain",
+      "wet edge"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Nomad Sculpt",
+    "chinese": "Nomad Sculpt 移动三维雕刻软件",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "I made a quick creature head in Nomad Sculpt for reference.",
+    "example_cn": "我在 Nomad Sculpt 里快速做了一个生物头部作为参考。",
+    "synonyms": [],
+    "related_words": [
+      "3D model reference",
+      "viewport",
+      "model export"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "SketchUp",
+    "chinese": "SketchUp 三维草图软件",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "SketchUp helped me block out the street corner before drawing it.",
+    "example_cn": "SketchUp 帮我在绘制前搭出街角的大结构。",
+    "synonyms": [],
+    "related_words": [
+      "architecture",
+      "camera view",
+      "scale reference"
+    ]
+  },
+  {
+    "category": "software_applications",
+    "word": "Miro",
+    "chinese": "Miro 在线白板软件",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "We collected mood boards and critique notes in Miro.",
+    "example_cn": "我们在 Miro 里整理情绪板和评图笔记。",
+    "synonyms": [],
+    "related_words": [
+      "mood board",
+      "research board",
+      "comment pin"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "artboard",
+    "chinese": "画板",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Put each poster option on a separate artboard.",
+    "example_cn": "把每个海报方案放在单独的画板上。",
+    "synonyms": [],
+    "related_words": [
+      "Adobe Illustrator",
+      "Affinity Designer",
+      "export setting"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "pasteboard",
+    "chinese": "版面外工作区",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Move unused sketches to the pasteboard instead of deleting them.",
+    "example_cn": "把暂时不用的草图移到版面外工作区，不要直接删除。",
+    "synonyms": [],
+    "related_words": [
+      "Adobe InDesign",
+      "spread",
+      "page"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "page",
+    "chinese": "页面",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Leave enough quiet space on the page for the title.",
+    "example_cn": "在页面上给标题留出足够的安静空间。",
+    "synonyms": [],
+    "related_words": [
+      "spread",
+      "facing pages",
+      "master page"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "spread",
+    "chinese": "跨页",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The monster appears across the whole spread for stronger impact.",
+    "example_cn": "怪物横跨整个跨页，视觉冲击更强。",
+    "synonyms": [
+      "two-page spread"
+    ],
+    "related_words": [
+      "page",
+      "facing pages",
+      "book dummy"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "master page",
+    "chinese": "主页模板",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Set the page number once on the master page.",
+    "example_cn": "在主页模板上统一设置页码。",
+    "synonyms": [
+      "parent page"
+    ],
+    "related_words": [
+      "page",
+      "page number",
+      "layout template"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "parent page",
+    "chinese": "父页面",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Apply the parent page to keep the chapter opener consistent.",
+    "example_cn": "应用父页面，让章节开头保持一致。",
+    "synonyms": [
+      "master page"
+    ],
+    "related_words": [
+      "Adobe InDesign",
+      "page",
+      "layout template"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "text frame",
+    "chinese": "文本框",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "The text frame should not cover the character's face.",
+    "example_cn": "文本框不应该遮住角色的脸。",
+    "synonyms": [],
+    "related_words": [
+      "overset text",
+      "paragraph style",
+      "text wrap"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "image frame",
+    "chinese": "图像框",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Crop the image frame tighter to focus on the hands.",
+    "example_cn": "把图像框裁得更紧，让注意力集中在手上。",
+    "synonyms": [
+      "picture frame"
+    ],
+    "related_words": [
+      "linked image",
+      "text wrap",
+      "layout"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "paragraph style",
+    "chinese": "段落样式",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Use a paragraph style so every caption looks consistent.",
+    "example_cn": "使用段落样式，让每条图注保持一致。",
+    "synonyms": [],
+    "related_words": [
+      "character style",
+      "leading",
+      "paragraph spacing"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "character style",
+    "chinese": "字符样式",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Apply a character style to the emphasized words only.",
+    "example_cn": "只给强调词应用字符样式。",
+    "synonyms": [],
+    "related_words": [
+      "paragraph style",
+      "typeface",
+      "tracking"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "baseline grid",
+    "chinese": "基线网格",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The baseline grid makes the picture book text feel calmer.",
+    "example_cn": "基线网格让绘本正文看起来更稳定。",
+    "synonyms": [],
+    "related_words": [
+      "leading",
+      "paragraph style",
+      "layout"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "gutter",
+    "chinese": "栏间距",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Increase the gutter so the two columns do not feel crowded.",
+    "example_cn": "加大栏间距，让两栏文字不显得拥挤。",
+    "synonyms": [],
+    "related_words": [
+      "column guide",
+      "margin guide",
+      "grid system"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "column guide",
+    "chinese": "分栏参考线",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Use a column guide to align the captions under the sketches.",
+    "example_cn": "用分栏参考线对齐草图下方的说明文字。",
+    "synonyms": [],
+    "related_words": [
+      "gutter",
+      "baseline grid",
+      "layout"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "facing pages",
+    "chinese": "对页",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Check the facing pages together, not one page at a time.",
+    "example_cn": "检查对页时要一起看，不要只看单页。",
+    "synonyms": [],
+    "related_words": [
+      "spread",
+      "page",
+      "book dummy"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "preflight panel",
+    "chinese": "印前检查面板",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The preflight panel warned me about a missing image link.",
+    "example_cn": "印前检查面板提醒我有一个图像链接缺失。",
+    "synonyms": [
+      "preflight"
+    ],
+    "related_words": [
+      "missing font",
+      "linked image",
+      "package file"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "package file",
+    "chinese": "打包文件",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Package the file before sending the book dummy to the printer.",
+    "example_cn": "把书籍样稿发给印厂前，先打包文件。",
+    "synonyms": [
+      "packaged file"
+    ],
+    "related_words": [
+      "linked image",
+      "missing font",
+      "Adobe InDesign"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "linked image",
+    "chinese": "链接图像",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Update the linked image after revising the cover art.",
+    "example_cn": "修改封面图后，更新链接图像。",
+    "synonyms": [
+      "placed image"
+    ],
+    "related_words": [
+      "image frame",
+      "package file",
+      "preflight panel"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "missing font",
+    "chinese": "缺失字体",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "A missing font can change the whole portfolio layout.",
+    "example_cn": "缺失字体可能改变整个作品集版面。",
+    "synonyms": [],
+    "related_words": [
+      "font family",
+      "preflight panel",
+      "package file"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "overset text",
+    "chinese": "溢出的文本",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The red plus sign means there is overset text.",
+    "example_cn": "红色加号表示有溢出的文本。",
+    "synonyms": [],
+    "related_words": [
+      "text frame",
+      "paragraph style",
+      "layout"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "text wrap",
+    "chinese": "文字环绕",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Use text wrap so the caption follows the object shape.",
+    "example_cn": "使用文字环绕，让图注顺着物体形状排列。",
+    "synonyms": [],
+    "related_words": [
+      "image frame",
+      "layout",
+      "Adobe InDesign"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "kerning",
+    "chinese": "字偶距",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Fix the kerning in the title before exporting the poster.",
+    "example_cn": "导出海报前，调整标题里的字偶距。",
+    "synonyms": [],
+    "related_words": [
+      "tracking",
+      "typeface",
+      "character style"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "tracking",
+    "chinese": "字距调整",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Wider tracking makes the small label easier to read.",
+    "example_cn": "更宽的字距让小标签更容易阅读。",
+    "synonyms": [
+      "letter spacing"
+    ],
+    "related_words": [
+      "kerning",
+      "character style",
+      "typeface"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "leading",
+    "chinese": "行距",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The leading is too tight for a calm picture book page.",
+    "example_cn": "对于安静的绘本页面来说，这个行距太紧了。",
+    "synonyms": [
+      "line spacing"
+    ],
+    "related_words": [
+      "paragraph style",
+      "baseline grid",
+      "text frame"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "typeface",
+    "chinese": "字体设计样式",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Choose a typeface that matches the voice of the story.",
+    "example_cn": "选择一个符合故事语气的字体样式。",
+    "synonyms": [
+      "font face"
+    ],
+    "related_words": [
+      "font family",
+      "glyph",
+      "character style"
+    ]
+  },
+  {
+    "category": "layout_typography_software",
+    "word": "glyph",
+    "chinese": "字形",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "This glyph feels too decorative for a simple caption.",
+    "example_cn": "这个字形对简单图注来说太装饰化了。",
+    "synonyms": [],
+    "related_words": [
+      "typeface",
+      "font family",
+      "character style"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "vector path",
+    "chinese": "矢量路径",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The vector path should follow the curve of the ribbon.",
+    "example_cn": "矢量路径应该顺着丝带的曲线走。",
+    "synonyms": [
+      "path"
+    ],
+    "related_words": [
+      "anchor point",
+      "bezier curve",
+      "pen tool"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "anchor point",
+    "chinese": "锚点",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Remove the extra anchor point to make the curve smoother.",
+    "example_cn": "删除多余的锚点，让曲线更顺。",
+    "synonyms": [],
+    "related_words": [
+      "vector path",
+      "handle",
+      "direct selection tool"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "bezier curve",
+    "chinese": "贝塞尔曲线",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "A cleaner bezier curve will make the leaf shape more elegant.",
+    "example_cn": "更干净的贝塞尔曲线会让叶子形状更优雅。",
+    "synonyms": [
+      "curve"
+    ],
+    "related_words": [
+      "anchor point",
+      "handle",
+      "pen tool"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "handle",
+    "chinese": "控制手柄",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Pull the handle gently to avoid a sharp bump in the curve.",
+    "example_cn": "轻轻拉控制手柄，避免曲线上出现突兀的鼓包。",
+    "synonyms": [
+      "direction handle"
+    ],
+    "related_words": [
+      "bezier curve",
+      "anchor point",
+      "vector path"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "pen tool",
+    "chinese": "钢笔工具",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Use the pen tool for the clean edge of the sticker design.",
+    "example_cn": "用钢笔工具绘制贴纸设计的干净边缘。",
+    "synonyms": [],
+    "related_words": [
+      "vector path",
+      "anchor point",
+      "bezier curve"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "direct selection tool",
+    "chinese": "直接选择工具",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Use the direct selection tool to move only one corner.",
+    "example_cn": "用直接选择工具只移动一个角。",
+    "synonyms": [],
+    "related_words": [
+      "anchor point",
+      "vector path",
+      "handle"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "shape builder tool",
+    "chinese": "形状生成器工具",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The shape builder tool is faster for merging simple icon shapes.",
+    "example_cn": "合并简单图标形状时，形状生成器工具更快。",
+    "synonyms": [],
+    "related_words": [
+      "pathfinder",
+      "compound path",
+      "boolean operation"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "pathfinder",
+    "chinese": "路径查找器",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Use pathfinder to cut the moon shape out of the circle.",
+    "example_cn": "用路径查找器从圆形里切出月亮形状。",
+    "synonyms": [],
+    "related_words": [
+      "shape builder tool",
+      "boolean operation",
+      "compound path"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "boolean operation",
+    "chinese": "布尔运算",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "A boolean operation can combine the window shapes cleanly.",
+    "example_cn": "布尔运算可以干净地合并窗户形状。",
+    "synonyms": [],
+    "related_words": [
+      "pathfinder",
+      "compound path",
+      "vector path"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "compound path",
+    "chinese": "复合路径",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Make a compound path so the holes stay open in the mask.",
+    "example_cn": "建立复合路径，让蒙版里的孔保持镂空。",
+    "synonyms": [],
+    "related_words": [
+      "vector path",
+      "pathfinder",
+      "clipping path"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "stroke weight",
+    "chinese": "描边粗细",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Lower the stroke weight on the distant buildings.",
+    "example_cn": "把远处建筑的描边粗细降低。",
+    "synonyms": [
+      "line weight"
+    ],
+    "related_words": [
+      "vector path",
+      "stroke panel",
+      "outline mode"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "fill color",
+    "chinese": "填充颜色",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Change the fill color before adjusting the outline.",
+    "example_cn": "先改变填充颜色，再调整轮廓。",
+    "synonyms": [],
+    "related_words": [
+      "swatch",
+      "stroke weight",
+      "vector path"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "stroke panel",
+    "chinese": "描边面板",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Open the stroke panel to round the ends of the line.",
+    "example_cn": "打开描边面板，把线条端点改成圆角。",
+    "synonyms": [],
+    "related_words": [
+      "stroke weight",
+      "dashed line",
+      "line cap"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "outline mode",
+    "chinese": "轮廓预览模式",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Outline mode helps reveal hidden path problems.",
+    "example_cn": "轮廓预览模式能帮助发现隐藏的路径问题。",
+    "synonyms": [],
+    "related_words": [
+      "vector path",
+      "anchor point",
+      "Adobe Illustrator"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "expand appearance",
+    "chinese": "扩展外观",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Expand appearance before sending the lettering to the cutter.",
+    "example_cn": "把手写字送去切割前，先扩展外观。",
+    "synonyms": [],
+    "related_words": [
+      "vector path",
+      "stroke weight",
+      "Adobe Illustrator"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "clipping path",
+    "chinese": "剪切路径",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Use a clipping path to keep the pattern inside the coat.",
+    "example_cn": "用剪切路径让图案只留在外套里面。",
+    "synonyms": [],
+    "related_words": [
+      "compound path",
+      "vector mask",
+      "image frame"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "vector mask",
+    "chinese": "矢量蒙版",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "A vector mask keeps the product silhouette crisp.",
+    "example_cn": "矢量蒙版能让产品剪影保持清晰。",
+    "synonyms": [],
+    "related_words": [
+      "clipping path",
+      "vector path",
+      "Adobe Photoshop"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "component",
+    "chinese": "组件",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Turn the button into a component before making more screens.",
+    "example_cn": "制作更多页面前，先把按钮做成组件。",
+    "synonyms": [],
+    "related_words": [
+      "instance",
+      "variant",
+      "design system"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "instance",
+    "chinese": "组件实例",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Edit the main component instead of changing every instance.",
+    "example_cn": "修改主组件，而不是逐个修改组件实例。",
+    "synonyms": [],
+    "related_words": [
+      "component",
+      "variant",
+      "Figma"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "variant",
+    "chinese": "变体",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Create a variant for the selected and unselected states.",
+    "example_cn": "为选中和未选中状态创建变体。",
+    "synonyms": [],
+    "related_words": [
+      "component",
+      "instance",
+      "design system"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "auto layout",
+    "chinese": "自动布局",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Auto layout keeps the portfolio cards aligned when the text changes.",
+    "example_cn": "文字变化时，自动布局能让作品集卡片保持对齐。",
+    "synonyms": [],
+    "related_words": [
+      "Figma",
+      "constraint",
+      "component"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "layout constraint",
+    "chinese": "布局约束",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Set a layout constraint so the image stays pinned to the top.",
+    "example_cn": "设置布局约束，让图像固定在顶部。",
+    "synonyms": [
+      "constraint setting"
+    ],
+    "related_words": [
+      "auto layout",
+      "frame",
+      "Figma"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "prototype",
+    "chinese": "交互原型",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The prototype shows how viewers move through the portfolio.",
+    "example_cn": "交互原型展示观众如何浏览作品集。",
+    "synonyms": [
+      "mockup"
+    ],
+    "related_words": [
+      "Figma",
+      "hotspot",
+      "presentation"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "frame tool",
+    "chinese": "框架工具",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Use the frame tool to separate each mobile screen.",
+    "example_cn": "用框架工具分开每个手机页面。",
+    "synonyms": [],
+    "related_words": [
+      "frame",
+      "auto layout",
+      "Figma"
+    ]
+  },
+  {
+    "category": "vector_design_software",
+    "word": "design system",
+    "chinese": "设计系统",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "A small design system keeps the presentation slides consistent.",
+    "example_cn": "一个小型设计系统能让展示幻灯片保持一致。",
+    "synonyms": [],
+    "related_words": [
+      "component",
+      "variant",
+      "shared library"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "layer group",
+    "chinese": "图层组",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Name the layer group before handing the file to a classmate.",
+    "example_cn": "把文件交给同学前，先命名图层组。",
+    "synonyms": [
+      "folder"
+    ],
+    "related_words": [
+      "Adobe Photoshop",
+      "blend mode",
+      "adjustment layer"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "blend mode",
+    "chinese": "混合模式",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Try a different blend mode for the light through the window.",
+    "example_cn": "给窗外透进来的光试一个不同的混合模式。",
+    "synonyms": [
+      "blending mode"
+    ],
+    "related_words": [
+      "multiply mode",
+      "screen mode",
+      "overlay mode"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "multiply mode",
+    "chinese": "正片叠底模式",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Multiply mode works well for transparent shadow layers.",
+    "example_cn": "正片叠底模式很适合透明的阴影图层。",
+    "synonyms": [
+      "multiply"
+    ],
+    "related_words": [
+      "blend mode",
+      "shadow color",
+      "layer group"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "screen mode",
+    "chinese": "滤色模式",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Screen mode can brighten the glow without painting over everything.",
+    "example_cn": "滤色模式可以提亮光晕，而不用覆盖所有内容。",
+    "synonyms": [
+      "screen"
+    ],
+    "related_words": [
+      "blend mode",
+      "highlight color",
+      "glow effect"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "overlay mode",
+    "chinese": "叠加模式",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Overlay mode added texture without hiding the drawing.",
+    "example_cn": "叠加模式增加了纹理，但没有盖住线稿。",
+    "synonyms": [
+      "overlay"
+    ],
+    "related_words": [
+      "blend mode",
+      "contrast in color",
+      "texture overlay"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "adjustment layer",
+    "chinese": "调整图层",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Use an adjustment layer to test a cooler ending scene.",
+    "example_cn": "用调整图层测试一个更冷的结尾场景。",
+    "synonyms": [],
+    "related_words": [
+      "gradient map",
+      "color balance",
+      "Adobe Photoshop"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "gradient map",
+    "chinese": "渐变映射",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "A gradient map helped unify the values in the poster.",
+    "example_cn": "渐变映射帮助统一了海报里的明度。",
+    "synonyms": [],
+    "related_words": [
+      "adjustment layer",
+      "value map",
+      "color key"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "color dodge",
+    "chinese": "颜色减淡",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Use color dodge carefully on the magical sparkles.",
+    "example_cn": "在魔法闪光上要谨慎使用颜色减淡。",
+    "synonyms": [],
+    "related_words": [
+      "blend mode",
+      "glow effect",
+      "highlight color"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "color burn",
+    "chinese": "颜色加深",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Color burn made the paper texture feel too heavy.",
+    "example_cn": "颜色加深让纸张纹理显得太重。",
+    "synonyms": [],
+    "related_words": [
+      "blend mode",
+      "shadow color",
+      "multiply mode"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "lock transparency",
+    "chinese": "锁定透明像素",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Lock transparency before repainting the flat shape.",
+    "example_cn": "重新上色这个平面形状前，先锁定透明像素。",
+    "synonyms": [
+      "alpha lock"
+    ],
+    "related_words": [
+      "layer group",
+      "fill color",
+      "Procreate"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "alpha lock",
+    "chinese": "透明锁定",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Alpha lock lets me shade the character without leaving the shape.",
+    "example_cn": "透明锁定让我可以在不超出形状的情况下给角色加阴影。",
+    "synonyms": [
+      "lock transparency"
+    ],
+    "related_words": [
+      "Procreate",
+      "fill color",
+      "layer group"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "reference layer",
+    "chinese": "参考图层",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Set the ink layer as a reference layer before filling color.",
+    "example_cn": "填色前，把墨线层设为参考图层。",
+    "synonyms": [],
+    "related_words": [
+      "Clip Studio Paint",
+      "fill color",
+      "line art"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "stabilizer",
+    "chinese": "防抖修正",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Turn down the stabilizer if the line feels too stiff.",
+    "example_cn": "如果线条太僵硬，就把防抖修正调低。",
+    "synonyms": [
+      "line stabilizer"
+    ],
+    "related_words": [
+      "brush stroke",
+      "Clip Studio Paint",
+      "line art"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "ruler tool",
+    "chinese": "尺规工具",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The ruler tool helps keep the window frames straight.",
+    "example_cn": "尺规工具能让窗框保持笔直。",
+    "synonyms": [],
+    "related_words": [
+      "perspective ruler",
+      "symmetry ruler",
+      "Clip Studio Paint"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "perspective ruler",
+    "chinese": "透视尺",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Use a perspective ruler for the hallway background.",
+    "example_cn": "画走廊背景时使用透视尺。",
+    "synonyms": [],
+    "related_words": [
+      "ruler tool",
+      "vanishing point",
+      "background"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "symmetry ruler",
+    "chinese": "对称尺",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "A symmetry ruler is useful for designing a mask.",
+    "example_cn": "设计面具时，对称尺很有用。",
+    "synonyms": [],
+    "related_words": [
+      "ruler tool",
+      "character design",
+      "ornament"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "liquify tool",
+    "chinese": "液化工具",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The liquify tool can fix a small proportion issue in the sketch.",
+    "example_cn": "液化工具可以修正草图里的小比例问题。",
+    "synonyms": [
+      "warp tool"
+    ],
+    "related_words": [
+      "proportion",
+      "face adjustment",
+      "Adobe Photoshop"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "timelapse recording",
+    "chinese": "延时录像",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The timelapse recording is helpful for a process presentation.",
+    "example_cn": "延时录像对过程展示很有帮助。",
+    "synonyms": [
+      "process recording"
+    ],
+    "related_words": [
+      "Procreate",
+      "process documentation",
+      "presentation"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "brush library",
+    "chinese": "笔刷库",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Organize the brush library before starting the texture pass.",
+    "example_cn": "开始质感刻画前，先整理笔刷库。",
+    "synonyms": [],
+    "related_words": [
+      "brush preset",
+      "brush engine",
+      "Procreate"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "brush engine",
+    "chinese": "笔刷引擎",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "This brush engine responds well to light pen pressure.",
+    "example_cn": "这个笔刷引擎对轻微笔压反应很好。",
+    "synonyms": [],
+    "related_words": [
+      "brush library",
+      "pressure sensitivity",
+      "Corel Painter"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "texture overlay",
+    "chinese": "纹理叠加",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "A subtle texture overlay made the digital piece feel less flat.",
+    "example_cn": "轻微的纹理叠加让数字作品不那么平。",
+    "synonyms": [],
+    "related_words": [
+      "overlay mode",
+      "paper grain",
+      "surface finish"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "halftone",
+    "chinese": "半调网点",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Halftone dots gave the poster a printed comic feeling.",
+    "example_cn": "半调网点让海报有了印刷漫画感。",
+    "synonyms": [
+      "dot pattern"
+    ],
+    "related_words": [
+      "screentone",
+      "print texture",
+      "comic style"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "screentone",
+    "chinese": "网点纸效果",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Use screentone to separate the jacket from the background.",
+    "example_cn": "用网点纸效果把夹克和背景区分开。",
+    "synonyms": [
+      "tone sheet"
+    ],
+    "related_words": [
+      "Clip Studio Paint",
+      "halftone",
+      "comic panel"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "3D model reference",
+    "chinese": "三维模型参考",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "A 3D model reference helped me solve the difficult hand angle.",
+    "example_cn": "三维模型参考帮我解决了困难的手部角度。",
+    "synonyms": [],
+    "related_words": [
+      "pose reference",
+      "camera view",
+      "Clip Studio Paint"
+    ]
+  },
+  {
+    "category": "digital_painting_software",
+    "word": "canvas rotation",
+    "chinese": "画布旋转",
+    "part_of_speech": "noun",
+    "difficulty": 1,
+    "example_en": "Canvas rotation makes long curved strokes easier to draw.",
+    "example_cn": "画长弧线时，画布旋转会更顺手。",
+    "synonyms": [],
+    "related_words": [
+      "drawing angle",
+      "Procreate",
+      "brush stroke"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "viewport",
+    "chinese": "视口",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Change the viewport angle before judging the 3D pose.",
+    "example_cn": "判断三维姿势前，先改变视口角度。",
+    "synonyms": [],
+    "related_words": [
+      "Blender",
+      "camera view",
+      "3D model reference"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "timeline panel",
+    "chinese": "时间轴面板",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The timeline panel shows where the title fade begins.",
+    "example_cn": "时间轴面板显示标题淡入从哪里开始。",
+    "synonyms": [],
+    "related_words": [
+      "keyframe",
+      "After Effects",
+      "Premiere Pro"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "keyframe",
+    "chinese": "关键帧",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Move the second keyframe to slow down the camera move.",
+    "example_cn": "移动第二个关键帧，让镜头运动变慢。",
+    "synonyms": [],
+    "related_words": [
+      "timeline panel",
+      "motion test",
+      "After Effects"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "onion skin",
+    "chinese": "洋葱皮显示",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Onion skin helps compare the new gesture with the previous drawing.",
+    "example_cn": "洋葱皮显示有助于比较新动作和上一张图。",
+    "synonyms": [],
+    "related_words": [
+      "animation",
+      "keyframe",
+      "motion test"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "render engine",
+    "chinese": "渲染引擎",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The render engine changed the mood of the lighting study.",
+    "example_cn": "渲染引擎改变了光线练习的氛围。",
+    "synonyms": [],
+    "related_words": [
+      "Blender",
+      "shader",
+      "render pass"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "material node",
+    "chinese": "材质节点",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Adjust the material node to make the glass less reflective.",
+    "example_cn": "调整材质节点，让玻璃反光弱一些。",
+    "synonyms": [],
+    "related_words": [
+      "shader",
+      "texture map",
+      "Blender"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "shader",
+    "chinese": "着色器",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The shader made the metal prop feel more believable.",
+    "example_cn": "着色器让金属道具更可信。",
+    "synonyms": [],
+    "related_words": [
+      "material node",
+      "render engine",
+      "texture map"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "UV map",
+    "chinese": "UV 贴图坐标",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Fix the UV map before painting the label texture.",
+    "example_cn": "绘制标签纹理前，先修正 UV 贴图坐标。",
+    "synonyms": [],
+    "related_words": [
+      "texture map",
+      "model import",
+      "Blender"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "texture map",
+    "chinese": "纹理贴图",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The texture map adds scratches to the old robot.",
+    "example_cn": "纹理贴图给旧机器人增加了划痕。",
+    "synonyms": [],
+    "related_words": [
+      "UV map",
+      "shader",
+      "material node"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "model import",
+    "chinese": "模型导入",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Check the scale after model import.",
+    "example_cn": "模型导入后要检查比例。",
+    "synonyms": [],
+    "related_words": [
+      "3D model reference",
+      "Blender",
+      "Nomad Sculpt"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "camera view",
+    "chinese": "相机视图",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The camera view made the room feel too cramped.",
+    "example_cn": "这个相机视图让房间显得太拥挤。",
+    "synonyms": [],
+    "related_words": [
+      "viewport",
+      "focal length",
+      "establishing shot"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "focal length",
+    "chinese": "焦距",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "A longer focal length made the portrait feel flatter.",
+    "example_cn": "更长的焦距让肖像显得更平。",
+    "synonyms": [],
+    "related_words": [
+      "camera view",
+      "wide shot",
+      "close-up"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "render pass",
+    "chinese": "渲染通道",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Export a shadow render pass for easier compositing.",
+    "example_cn": "导出阴影渲染通道，方便后期合成。",
+    "synonyms": [],
+    "related_words": [
+      "render engine",
+      "compositing",
+      "After Effects"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "storyboard panel",
+    "chinese": "故事板画格",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Each storyboard panel should show a clear action.",
+    "example_cn": "每个故事板画格都应该表现一个清楚的动作。",
+    "synonyms": [],
+    "related_words": [
+      "animatic",
+      "sequence",
+      "story beat"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "animatic",
+    "chinese": "动态分镜",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "The animatic revealed that the scene transition was too fast.",
+    "example_cn": "动态分镜显示这个场景转换太快了。",
+    "synonyms": [],
+    "related_words": [
+      "storyboard panel",
+      "timeline panel",
+      "pacing"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "motion test",
+    "chinese": "动效测试",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Do a motion test before polishing the character animation.",
+    "example_cn": "打磨角色动画前，先做一个动效测试。",
+    "synonyms": [],
+    "related_words": [
+      "keyframe",
+      "animatic",
+      "After Effects"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "asset library",
+    "chinese": "素材库",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Keep the icons in the asset library for future projects.",
+    "example_cn": "把图标放进素材库，方便以后的项目使用。",
+    "synonyms": [],
+    "related_words": [
+      "Adobe Bridge",
+      "shared library",
+      "file organization"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "cloud document",
+    "chinese": "云端文档",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Save a cloud document so the instructor can leave comments.",
+    "example_cn": "保存云端文档，方便老师留下评论。",
+    "synonyms": [],
+    "related_words": [
+      "version history",
+      "shared folder",
+      "Figma"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "version history",
+    "chinese": "版本历史",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Use version history to recover the earlier color layout.",
+    "example_cn": "用版本历史恢复之前的色彩版面。",
+    "synonyms": [],
+    "related_words": [
+      "cloud document",
+      "shared library",
+      "feedback"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "shared library",
+    "chinese": "共享库",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "The shared library keeps team icons consistent.",
+    "example_cn": "共享库能让团队图标保持一致。",
+    "synonyms": [],
+    "related_words": [
+      "component",
+      "design system",
+      "asset library"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "comment pin",
+    "chinese": "评论标记",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Place a comment pin directly on the unclear character pose.",
+    "example_cn": "把评论标记直接放在不清楚的角色姿势上。",
+    "synonyms": [],
+    "related_words": [
+      "Figma",
+      "feedback",
+      "revision request"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "handoff",
+    "chinese": "交接",
+    "part_of_speech": "noun",
+    "difficulty": 3,
+    "example_en": "Prepare a clean handoff file for the art director.",
+    "example_cn": "为艺术指导准备一个清楚的交接文件。",
+    "synonyms": [
+      "developer handoff"
+    ],
+    "related_words": [
+      "export preset",
+      "shared library",
+      "client brief"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "export preset",
+    "chinese": "导出预设",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Save an export preset for the portfolio thumbnails.",
+    "example_cn": "为作品集缩略图保存一个导出预设。",
+    "synonyms": [],
+    "related_words": [
+      "batch export",
+      "delivery folder",
+      "Premiere Pro"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "batch export",
+    "chinese": "批量导出",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "Batch export the process images after renaming the files.",
+    "example_cn": "重命名文件后，批量导出过程图。",
+    "synonyms": [],
+    "related_words": [
+      "export preset",
+      "Adobe Bridge",
+      "delivery folder"
+    ]
+  },
+  {
+    "category": "motion_3d_collaboration",
+    "word": "plugin",
+    "chinese": "插件",
+    "part_of_speech": "noun",
+    "difficulty": 2,
+    "example_en": "A plugin can speed up repetitive layout tasks.",
+    "example_cn": "插件可以加快重复性的版面任务。",
+    "synonyms": [
+      "add-on"
+    ],
+    "related_words": [
+      "Figma",
+      "Adobe Photoshop",
+      "workflow"
+    ]
+  }
+]
